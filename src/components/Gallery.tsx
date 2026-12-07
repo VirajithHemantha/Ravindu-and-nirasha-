@@ -5,10 +5,8 @@ import { X, ZoomIn } from 'lucide-react';
 // w / h = real pixel size of each photo, so every frame matches its image exactly
 const images = [
   { id: 1, url: '/a/doorway.jpeg', w: 960, h: 1280, title: 'Forever Together' },
-  { id: 2, url: '/a/garden-arch.jpeg', w: 1280, h: 960, title: 'Under the Moonlight' },
   { id: 3, url: '/a/lakeside.jpeg', w: 769, h: 1024, title: 'Our Adventures' },
   { id: 4, url: '/a/bouquhet.jpeg', w: 959, h: 1280, title: 'Sweet Moments' },
-  { id: 5, url: '/a/airport.jpeg', w: 960, h: 1280, title: 'Our Journey' },
 ];
 
 const FALLBACK = 'https://images.unsplash.com/photo-1519225421980-715cb02151ff?q=80&w=800&auto=format&fit=crop';
